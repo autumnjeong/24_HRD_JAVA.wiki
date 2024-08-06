@@ -10,3 +10,5 @@
 * 코딩문제 : https://codeup.kr/
 
 * 통합개발 환경 eclipse설치 : https://www.eclipse.org/
+
+* 자바는 class로 시작 class name은 반드시 대문자로 작성
