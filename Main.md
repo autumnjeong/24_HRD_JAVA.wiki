@@ -14,5 +14,3 @@
 * 자바는 class로 시작 class name은 반드시 대문자로 작성
 
 * D2Coding 폰트 : https://d2.naver.com/news/6492529
-
-2. 첫번째 예제 : https://github.com/autumnjeong/24_HRD_JAVA/blob/main/Hello.java
