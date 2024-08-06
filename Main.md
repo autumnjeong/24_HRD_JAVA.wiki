@@ -13,4 +13,5 @@
 
 * 자바는 class로 시작 class name은 반드시 대문자로 작성
 
-* D2Coding 폰트 : https://d2.naver.com/news/6492529
+* D2Coding 폰트 : https://d2.naver.com/news/6492529 (@붙은걸로 하면 한글이 가로로 출력됨)
+
