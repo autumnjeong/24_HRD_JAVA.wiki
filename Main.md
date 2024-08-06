@@ -1,8 +1,10 @@
 # 객체 지향 프로그래밍 기초
 ## 자바 01
-1. 자바 환경 설정 
+1. 자바 환경 설정 (기타 링크)
 * JDK22설치 : https://www.oracle.com/kr/java/technologies/downloads/#jdk22-windows (x64 Installer 다운로드)
 
 * 교수님 자료 링크 : https://github.com/heegyun/HRD_Java
 
 * 프로그래머스 : https://programmers.co.kr/ (채용, 코딩테스트 등등)
+
+* 코딩문제 : https://codeup.kr/
