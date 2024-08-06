@@ -15,4 +15,4 @@
 
 * D2Coding 폰트 : https://d2.naver.com/news/6492529
 
-2. 첫번째 예제
+2. 첫번째 예제 : https://github.com/autumnjeong/24_HRD_JAVA/blob/main/Hello.java
