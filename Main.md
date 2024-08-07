@@ -2,7 +2,6 @@
 
 
 ## 자바 01
-[day01 notion](https://www.notion.so/8565c8aea89b46a8b050e03db99fc9f7?pvs=4)
 1. 자바 환경 설정 (기타 링크)
 * [JDK22설치](https://www.oracle.com/kr/java/technologies/downloads/#jdk22-windows) (x64 Installer 다운로드)
 
@@ -22,7 +21,6 @@
 
 
 ## 자바 02
-[day02 notion](https://www.notion.so/e23a4f383774413bb07bb793a6a8f3e9?pvs=4)
 
 - 개념
     - 실행 흐름: main() 메소드의 시작 중괄호({)에서 끝 중괄호(})까지 위부터 아래로 실행되는 흐름
