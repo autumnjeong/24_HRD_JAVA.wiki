@@ -2,6 +2,7 @@
 
 
 ## 자바 01
+[day01 notion](https://www.notion.so/8565c8aea89b46a8b050e03db99fc9f7?pvs=4)
 1. 자바 환경 설정 (기타 링크)
 * [JDK22설치](https://www.oracle.com/kr/java/technologies/downloads/#jdk22-windows) (x64 Installer 다운로드)
 
