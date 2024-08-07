@@ -22,5 +22,5 @@
 
 
 ## 자바 02
+[day02 notion](https://www.notion.so/e23a4f383774413bb07bb793a6a8f3e9?pvs=4)
 1. 조건문
-* 
