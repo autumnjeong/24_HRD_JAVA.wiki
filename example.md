@@ -23,3 +23,6 @@
 14. [2-14(은행)](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day02/Bank.java)
 15. [2-15(369)-continue](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day02/Game.java)
 16. [2-16-RefType](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day02/RefType.java)
+
+## 2024.08.08
+1. [3-1-배열]()
