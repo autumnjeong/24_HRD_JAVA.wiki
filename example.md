@@ -53,9 +53,9 @@
 8. [4-8(은행 APP)](https://github.com/autumnjeong/24_HRD_JAVA/tree/main/day04/BankApplication.java)
 9. [4-9(은행_t)](https://github.com/autumnjeong/24_HRD_JAVA/tree/main/day04/Account_t.java)
 10. [4-10(은행 APP_t)](https://github.com/autumnjeong/24_HRD_JAVA/tree/main/day04/BankApplication_t.java)
-11. [4-11(폰)-상속][https://github.com/autumnjeong/24_HRD_JAVA/tree/main/day04/Phone.java]
-12. [4-12(스마트폰)-상속][https://github.com/autumnjeong/24_HRD_JAVA/tree/main/day04/SmartPhone.java]
-13. [4-13(스마트폰 예제)-상속][https://github.com/autumnjeong/24_HRD_JAVA/tree/main/day04/SmartPhoneExam.java]
+11. [4-11(폰)-상속](https://github.com/autumnjeong/24_HRD_JAVA/tree/main/day04/Phone.java)
+12. [4-12(스마트폰)-상속](https://github.com/autumnjeong/24_HRD_JAVA/tree/main/day04/SmartPhone.java)
+13. [4-13(스마트폰 예제)-상속](https://github.com/autumnjeong/24_HRD_JAVA/tree/main/day04/SmartPhoneExam.java)
 14. [4-14(타이어)](https://github.com/autumnjeong/24_HRD_JAVA/tree/main/day04/Tire.java)
 15. [4-15(한국 타이어)](https://github.com/autumnjeong/24_HRD_JAVA/tree/main/day04/HankookTire.java)
 16. [4-16(금호 타이어)](https://github.com/autumnjeong/24_HRD_JAVA/tree/main/day04/KumhoTire.java)
