@@ -76,5 +76,5 @@
 11. [5-11(Dao)](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day05/DaoExam.java)
 12. [5-12(Button)](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day05/ButtonExam.java)
 13. [5-13-Swing](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day05/SwingTest.java)
-14. [5-14](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day05/CarExam.java)
-15. [5-15](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day05/ActionExam.java)
+14. [5-14(CarExam)](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day05/CarExam.java)
+15. [5-15(ActionExam)](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day05/ActionExam.java)
