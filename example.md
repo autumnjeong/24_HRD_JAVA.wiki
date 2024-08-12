@@ -63,20 +63,18 @@
 18. [4-18(게임)](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day04/Game.java)
 
 ## 2024.08.12
-1. [5-1(사람)](Person.java)
-2. [5-2(학생)](Student.java)
-3. [5-3(교사)](Teacher.java)
-4. [5-4(직원)](Staff.java)
-5. [5-5(App)](SchoolApp.java)
-6. [5-6(동물)-추상클래스](AnimalTest.java)
-7. [5-7(프린트)-인터페이스](Printable.java)
-8. [5-8(프린트)-메인클래스](PrintText.java)
-9. [5-9(무기)-인터페이스 자동상속](Main.java)
-10. [5-10(교통)](DriverTast.java)
-11. [5-11(Dao)](DaoExam.java)
-12. [5-12(Button)](ButtonExam.java)
-13. [5-13-Swing](SwingTest.java)
-14. [5-14]
-15. [5-15]
-16. [5-16]
-17. [5-17]
+1. [5-1(사람)](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day05/Person.java)
+2. [5-2(학생)](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day05/Student.java)
+3. [5-3(교사)](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day05/Teacher.java)
+4. [5-4(직원)](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day05/Staff.java)
+5. [5-5(App)](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day05/SchoolApp.java)
+6. [5-6(동물)-추상클래스](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day05/AnimalTest.java)
+7. [5-7(프린트)-인터페이스](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day05/Printable.java)
+8. [5-8(프린트)-메인클래스](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day05/PrintText.java)
+9. [5-9(무기)-인터페이스 자동상속](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day05/Main.java)
+10. [5-10(교통)](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day05/DriverTast.java)
+11. [5-11(Dao)](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day05/DaoExam.java)
+12. [5-12(Button)](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day05/ButtonExam.java)
+13. [5-13-Swing](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day05/SwingTest.java)
+14. [5-14](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day05/CarExam.java)
+15. [5-15](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day05/ActionExam.java)
