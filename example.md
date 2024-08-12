@@ -62,3 +62,21 @@
 17. [4-17(차&타이어(4-5))-오버라이딩](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day04/CarExam.java)
 18. [4-18(게임)](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day04/Game.java)
 
+## 2024.08.12
+1. [5-1(사람)](Person.java)
+2. [5-2(학생)](Student.java)
+3. [5-3(교사)](Teacher.java)
+4. [5-4(직원)](Staff.java)
+5. [5-5(App)](SchoolApp.java)
+6. [5-6(동물)-추상클래스](AnimalTest.java)
+7. [5-7]
+8. [5-8]
+9. [5-9]
+10. [5-10]
+11. [5-11]
+12. [5-12]
+13. [5-13]
+14. [5-14]
+15. [5-15]
+16. [5-16]
+17. [5-17]
