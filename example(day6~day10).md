@@ -11,3 +11,4 @@
 10. [6-10(은행)-메인 예외](AccountExam.java)
 11. [6-11(입출력)](FileWriterExam.java)
 12. [6-12(입출력)-문자 읽기](ReadExam.java)
+13. [6-13(입출력)-오류](DataInOutStream.java)
