@@ -11,4 +11,4 @@
 10. [6-10(은행)-메인 예외](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day06/AccountExam.java)
 11. [6-11(입출력)](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day06/FileWriterExam.java)
 12. [6-12(입출력)-문자 읽기](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day06/ReadExam.java)
-13. [6-13(입출력)-오류](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day06/DataInOutStream.java)
+13. [6-13(입출력)](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day06/DataInOutStream.java)
