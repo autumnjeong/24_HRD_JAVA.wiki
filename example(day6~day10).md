@@ -1,4 +1,4 @@
-## 2024.08.13
+## 2024.08.13 (day6)
 1. [6-1(쇼핑몰)-Cell Phone](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day06/CellPhone.java)
 2. [6-2(쇼핑몰)-Product](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day06/Product.java)
 3. [6-3(쇼핑몰)-I Shop](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day06/IShop.java)
@@ -13,7 +13,7 @@
 12. [6-12(입출력)-문자 읽기](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day06/ReadExam.java)
 13. [6-13(입출력)](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day06/DataInOutStream.java)
 
-## 2024.08.14
+## 2024.08.14 (day7)
 1. [7-1(입출력)-1byte](INputStreamTest.java)
 2. [7-2(입출력)-Buffer](FileOut.java)
 3. [7-3(파일 복사해서 txt파일 생성)](FileCopyAndConsoleOut.java)
