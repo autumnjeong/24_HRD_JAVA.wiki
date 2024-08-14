@@ -1,4 +1,4 @@
-## 2024.08.06
+## 2024.08.06 (day1)
 1. [1-1](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day01/src/day01/Hello.java)
 2. [1-2](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day01/src/day01/VarTast1.java)
 3. [1-3](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day01/src/day01/VarTast2.java)
@@ -6,7 +6,7 @@
 5. [1-5(계산기)](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day01/src/day01/VarTast5.java)
 6. [1-6(계산기 무한 반복)](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day01/src/day01/VarTast6.java)
 
-## 2024.08.07
+## 2024.08.07 (day2)
 1. [2-1(학점)-if조건문](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day02/IfExam.java)
 2. [2-2(구매자)-if조건문](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day02/IfExam2.java)
 3. [2-3(관리자)-if조건문](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day02/IfExam3.java)
@@ -24,7 +24,7 @@
 15. [2-15(369)-continue](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day02/Game.java)
 16. [2-16-RefType](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day02/RefType.java)
 
-## 2024.08.08
+## 2024.08.08 (day3)
 1. [3-1-배열](https://github.com/autumnjeong/24_HRD_JAVA/tree/main/day03/MultiArrayExam.java)
 2. [3-2(총합, 평균)-다중 배열](https://github.com/autumnjeong/24_HRD_JAVA/tree/main/day03/MultiArrayExam2.java)
 3. [3-3(학급 평균)-다중 배열](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day03/Student.java)
@@ -42,7 +42,7 @@
 15. [3-15(MemberTest)](https://github.com/autumnjeong/24_HRD_JAVA/tree/main/day03/MemberTest.java)
 16. [3-16(printer)](https://github.com/autumnjeong/24_HRD_JAVA/tree/main/day03/Printer.java)
 
-## 2024.08.09
+## 2024.08.09 (day4)
 1. [4-1(집)](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day04/Main.java)
 2. [4-2(사람)](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day04/Person.java)
 3. [4-3(회사)](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day04/Company.java)
@@ -62,7 +62,7 @@
 17. [4-17(차&타이어(4-5))-오버라이딩](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day04/CarExam.java)
 18. [4-18(게임)](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day04/Game.java)
 
-## 2024.08.12
+## 2024.08.12 (day5)
 1. [5-1(사람)](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day05/Person.java)
 2. [5-2(학생)](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day05/Student.java)
 3. [5-3(교사)](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day05/Teacher.java)
