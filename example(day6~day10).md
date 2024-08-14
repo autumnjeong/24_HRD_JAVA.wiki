@@ -23,7 +23,7 @@
 7. [7-7-TCP클라이언트](ClientExam.java)
 8. [7-8(데이터 주고받기)-TCP서버](EchoServer.java)
 9. [7-9(데이터 주고받기)-TCP클라이언트](EchoClient.java)
-10. [7-10](.java)
+10. [7-10](NewsServer.java)
 11. [7-11](.java)
 12. [7-12](.java)
 13. [7-13](.java)
