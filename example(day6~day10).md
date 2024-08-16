@@ -29,7 +29,7 @@
 1. [8-1(IP로 다른 컴퓨터와 통신)](ConsolChatClient.java)
 2. [8-2(다중통신서버)](MultiServer.java)
 3. [8-3(다중통신클라이언트)](MultiClient.java)
-4. [8-4](.java)
+4. [8-4(list)](LIstExam.java)
 5. [8-5](.java)
 6. [8-6](.java)
 7. [8-7](.java)
