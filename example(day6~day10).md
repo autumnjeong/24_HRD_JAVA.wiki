@@ -35,12 +35,12 @@
 7. [8-7(예제7)-ProductServer](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/dya07/ProductServer.java)
 
 ## 2024.08.19 (day9)
-1. [9-1(DBTest)](DBTest.java)
-2. [9-2(UserInsertExam)](UserInsertExam.java)
-3. [9-3(UserSelectExam)](UserSelectExam.java)
-4. [9-4(BoardInsertExam)](BoardInsertExam.java)
-5. [9-5(BoardSelectExam)](BoardSelectExam.java)
-6. [9-6(PersonSelect)-객체지향 활용](PersonSelect.java)
-7. [9-7(Person)-은닉화](Person.java)
+1. [9-1(DBTest)](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day09/DBTest.java)
+2. [9-2(UserInsertExam)](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day09/UserInsertExam.java)
+3. [9-3(UserSelectExam)](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day09/UserSelectExam.java)
+4. [9-4(BoardInsertExam)](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day09/BoardInsertExam.java)
+5. [9-5(BoardSelectExam)](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day09/BoardSelectExam.java)
+6. [9-6(PersonSelect)-객체지향 활용](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day09/PersonSelect.java)
+7. [9-7(Person)-은닉화](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day09/Person.java)
 
 
