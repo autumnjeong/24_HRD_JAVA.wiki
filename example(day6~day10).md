@@ -43,4 +43,9 @@
 6. [9-6(PersonSelect)-객체지향 활용](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day09/PersonSelect.java)
 7. [9-7(Person)-은닉화](https://github.com/autumnjeong/24_HRD_JAVA/blob/main/day09/Person.java)
 
-
+## 2024.08.20 (day9)
+1. [10-1(db데이터 연동)](ConnectDB.java)
+2. [10-2(연동 테스트)](ConnectDBTest.java)
+3. [10-3(DataModel)](DataModel.java)
+4. [10-4(Board)](Board.java)
+5. [10-5(BD를 이용한 목록)](BoardExam.java)
